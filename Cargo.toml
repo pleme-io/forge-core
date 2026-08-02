@@ -1,0 +1,22 @@
+[package]
+name = "forge-core"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89.0"
+license = "MIT"
+description = "Shared utilities for the pleme-io *-forge tool family: human-duration parser, common types, and other concerns that emerge as more forge tools land."
+repository = "https://github.com/pleme-io/forge-core"
+homepage = "https://github.com/pleme-io/forge-core"
+readme = "README.md"
+categories = ["development-tools"]
+keywords = ["forge", "finops", "duration"]
+
+[lib]
+name = "forge_core"
+path = "src/lib.rs"
+
+[dependencies]
+anyhow = "1.0"
+
+[lints.clippy]
+pedantic = "warn"
