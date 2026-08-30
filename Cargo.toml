@@ -1,10 +1,10 @@
 [package]
 name = "pleme-io-forge-core"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
 rust-version = "1.89.0"
 license = "MIT"
-description = "Shared utilities for the pleme-io *-forge tool family: human-duration parser, common types, and other concerns that emerge as more forge tools land."
+description = "Shared utilities for the pleme-io *-forge tool family: human-duration parser, the canonical JSONL cost event, shared CLI scaffolding, and other concerns that emerge as more forge tools land."
 repository = "https://github.com/pleme-io/forge-core"
 homepage = "https://github.com/pleme-io/forge-core"
 readme = "README.md"
@@ -17,6 +17,12 @@ path = "src/lib.rs"
 
 [dependencies]
 anyhow = "1.0"
+# Versions match what all eight consuming *-forge repos already resolve, so
+# adopting forge-core adds no new tree to their lockfiles.
+chrono = { version = "0.4", features = ["serde"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 
 [lints.clippy]
 pedantic = "warn"
