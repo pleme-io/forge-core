@@ -491,11 +491,11 @@
         "pre-commit-hooks": "pre-commit-hooks"
       },
       "locked": {
-        "lastModified": 1798271037,
-        "narHash": "sha256-WSoxk1xNHKCLFWbLNeioPfeS0HhE4CyQsIKJTudVlQQ=",
+        "lastModified": 1798304150,
+        "narHash": "sha256-qbqhYSn9IAFogeesVn158zStQ2p518Gl4uKSUGG7Nu8=",
         "owner": "nix-community",
         "repo": "crate2nix",
-        "rev": "0b93e2d495255b27b71ed1d6fd00c2155fbf7673",
+        "rev": "1b70b79fbe84cbffa0d25658719731736042c0ba",
         "type": "github"
       },
       "original": {
@@ -1157,11 +1157,11 @@
         "rust-analyzer-src": "rust-analyzer-src"
       },
       "locked": {
-        "lastModified": 1797947096,
-        "narHash": "sha256-WL2OgzSqwHhEZ4HJlI2k4GCI8+ibVhZ8uygg5vvNmo0=",
+        "lastModified": 1798288973,
+        "narHash": "sha256-1ho33fVBwXYfoSXGH1KFuC+WZP7ZDdOdvb2LL6IYo8I=",
         "owner": "nix-community",
         "repo": "fenix",
-        "rev": "757b2ac18143970ba45009f8d809ea76bcc59f10",
+        "rev": "c29c9fd2322467c490bd254fbc8bd44c25051aa3",
         "type": "github"
       },
       "original": {
@@ -4140,11 +4140,11 @@
     "rust-analyzer-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1797864150,
-        "narHash": "sha256-uM4JF0l2TMXZivVPtvyhS+9YV8zVpaEeyaO4CZfBQII=",
+        "lastModified": 1798203553,
+        "narHash": "sha256-GWMDMg6hW7gvuNu0fdDHdvH5reKz0qrcKeyAUJiCthg=",
         "owner": "rust-lang",
         "repo": "rust-analyzer",
-        "rev": "f7b00e7289dc3bf8fb2674932b902f5429c2246d",
+        "rev": "7a25ec2e3a7927483fe7a61937c6dbc4c47ed87c",
         "type": "github"
       },
       "original": {
@@ -4335,11 +4335,11 @@
         "tatara-lisp": "tatara-lisp"
       },
       "locked": {
-        "lastModified": 1798324842,
-        "narHash": "sha256-M3r97Ka+ob4TNK5vtXFreCY5Vn8E29vSSL7bTjWmf2k=",
+        "lastModified": 1798389154,
+        "narHash": "sha256-5rND7lp32VrHTCUe1ZGKIGEoxrRFT7SGfWm5vgrtBK8=",
         "owner": "pleme-io",
         "repo": "substrate",
-        "rev": "f30a1096abee32bdbabf75b4ac58b34608d0a5b8",
+        "rev": "14408314d8a72195cf389fb0a662fcfca72ccef3",
         "type": "github"
       },
       "original": {
